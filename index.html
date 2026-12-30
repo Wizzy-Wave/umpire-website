@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umpire: DRS for Local Cricket Leagues</title>
+  <meta name="description" content="Umpire brings real-time decision review to local cricket leagues. Record, review and settle on-field calls in seconds, right from your phone." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="2.4" height="14" rx="1"/><rect x="10.8" y="7" width="2.4" height="14" rx="1"/><rect x="16.6" y="7" width="2.4" height="14" rx="1"/><rect x="4.5" y="4" width="7" height="1.8" rx=".9"/><rect x="12.5" y="4" width="7" height="1.8" rx=".9"/></svg></span>
+        <span>Umpire</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#download" class="btn btn-small">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <svg class="ground" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="mow" width="120" height="760" patternUnits="userSpaceOnUse">
+          <rect width="60" height="760" fill="#1d7a45"/>
+          <rect x="60" width="60" height="760" fill="#17693b"/>
+        </pattern>
+        <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+          <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+        </radialGradient>
+        <clipPath id="field"><ellipse cx="760" cy="380" rx="620" ry="470"/></clipPath>
+      </defs>
+      <rect width="1200" height="760" fill="#0c3f24"/>
+      <g clip-path="url(#field)">
+        <rect width="1200" height="760" fill="url(#mow)"/>
+      </g>
+      <!-- boundary rope -->
+      <ellipse cx="760" cy="380" rx="600" ry="452" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="5"/>
+      <!-- 30-yard circle -->
+      <ellipse cx="760" cy="380" rx="300" ry="230" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="14 12"/>
+      <!-- pitch -->
+      <rect x="735" y="250" width="50" height="260" rx="3" fill="#c9b27c"/>
+      <rect x="735" y="250" width="50" height="260" rx="3" fill="url(#mow)" opacity=".08"/>
+      <!-- creases -->
+      <g stroke="#fff" stroke-width="2.5">
+        <line x1="722" y1="280" x2="798" y2="280"/>
+        <line x1="722" y1="480" x2="798" y2="480"/>
+        <line x1="728" y1="268" x2="792" y2="268"/>
+        <line x1="728" y1="492" x2="792" y2="492"/>
+        <line x1="742" y1="262" x2="742" y2="290"/>
+        <line x1="778" y1="262" x2="778" y2="290"/>
+        <line x1="742" y1="470" x2="742" y2="498"/>
+        <line x1="778" y1="470" x2="778" y2="498"/>
+      </g>
+      <!-- stumps -->
+      <g fill="#f5e6c4"><circle cx="754" cy="268" r="2.5"/><circle cx="760" cy="268" r="2.5"/><circle cx="766" cy="268" r="2.5"/>
+        <circle cx="754" cy="492" r="2.5"/><circle cx="760" cy="492" r="2.5"/><circle cx="766" cy="492" r="2.5"/></g>
+      <rect width="1200" height="760" fill="url(#vignette)"/>
+    </svg>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="mini-ball"></span>DRS for local leagues</span>
+        <h1>Every call deserves a <span class="accent">second look.</span></h1>
+        <p class="lead">
+          Umpire brings real-time decision review to grassroots cricket. Film the delivery
+          with one to three phones. AI tracks the ball and rebuilds it in 3D to settle LBWs on the field,
+          without a broadcast truck.
+        </p>
+        <div class="store-buttons">
+          <a href="https://testflight.apple.com/join/gychEzMQ" target="_blank" rel="noopener" class="store-btn" data-app="ios" aria-label="Download Umpire-ios">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Umpire-ios</span>
+          </a>
+          <a href="https://play.google.com/apps/test/com.wizzywave.umpire_camera/8" target="_blank" rel="noopener" class="store-btn" data-app="android" aria-label="Download Umpire-android">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Umpire-android</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone">
+          <div class="phone-screen">
+            <img src="assets/lbw-3d.jpg" alt="Umpire's 3D LBW projection showing the ball path hitting the wicket with 72% confidence" />
+          </div>
+        </div>
+        <div class="decision-chip not-out">HITTING · 72%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM ===== -->
+  <section class="band">
+    <div class="seam" aria-hidden="true"></div>
+    <div class="container band-inner">
+      <p>
+        Pro cricket has DRS. Your Saturday league has a volunteer umpire, one angle and a lot of
+        arguing. <strong>Our Umpire App closes that gap.</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Built for the local game</h2>
+      <p class="section-sub">No broadcast truck needed. Just phones you already own.</p>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="var(--ball)"/><path d="M15 10c5 8 5 20 0 28M33 10c-5 8-5 20 0 28" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/><circle cx="36" cy="36" r="9" fill="var(--primary-dark)"/><path d="M33 32v8l6-4z" fill="#fff"/></svg></div>
+          <h3>3D LBW projection</h3>
+          <p>Ball path rebuilt in 3D from your own footage: measured points, fitted path, projected continuation and the bounce.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 48 48"><rect x="4" y="14" width="28" height="20" rx="4" fill="var(--primary)"/><path d="M32 21l10-6v18l-10-6z" fill="var(--primary)"/><circle cx="18" cy="24" r="6" fill="var(--ball)"/><path d="M15 20c2 2.5 2 5.5 0 8M21 20c-2 2.5-2 5.5 0 8" stroke="#fff" stroke-width="1.2" fill="none"/></svg></div>
+          <h3>One to three phones</h3>
+          <p>Use as many cameras as you have. Every phone shares a single 3D frame once AI has found the wickets in its view.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 48 48"><g transform="rotate(35 24 24)"><rect x="20" y="4" width="8" height="28" rx="3.5" fill="var(--willow)"/><rect x="22.2" y="31" width="3.6" height="13" rx="1.5" fill="var(--primary-dark)"/></g><circle cx="11" cy="36" r="6" fill="var(--ball)"/><path d="M8 32c2 2.5 2 5.5 0 8" stroke="#fff" stroke-width="1.2" fill="none"/></svg></div>
+          <h3>AI ball tracking</h3>
+          <p>AI sets up the pitch, then finds the ball and its bounce in every frame. You just send the review request.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 48 48"><rect x="6" y="6" width="36" height="36" rx="5" fill="var(--primary-dark)"/><text x="24" y="22" text-anchor="middle" font-size="9" font-weight="800" fill="var(--accent)" font-family="monospace">REVIEWS</text><rect x="11" y="27" width="8" height="10" rx="1.5" fill="var(--not-out)"/><rect x="20" y="27" width="8" height="10" rx="1.5" fill="var(--out)"/><rect x="29" y="27" width="8" height="10" rx="1.5" fill="#ffffff33"/></svg></div>
+          <h3>Live for everyone</h3>
+          <p>Players and spectators join with a match code and see the review move from preparing to verdict, live.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 48 48"><path d="M17 44V30l-5-4V14a3 3 0 0 1 6 0v8" fill="none" stroke="var(--primary-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 22V6a3 3 0 0 1 6 0v18h8a4 4 0 0 1 4 4v4c0 6-4 12-12 12h-7" fill="var(--bg-alt)" stroke="var(--primary-dark)" stroke-width="3" stroke-linejoin="round"/><circle cx="38" cy="10" r="6" fill="var(--out)"/></svg></div>
+          <h3>One umpire per match</h3>
+          <p>Only one device holds the umpire role and can request a review, so the call stays with the umpire.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><svg viewBox="0 0 48 48"><rect x="13" y="3" width="22" height="42" rx="5" fill="var(--primary-dark)"/><rect x="16" y="8" width="16" height="30" rx="2" fill="var(--primary)"/><g fill="var(--willow)"><rect x="19" y="16" width="2" height="14" rx="1"/><rect x="23" y="16" width="2" height="14" rx="1"/><rect x="27" y="16" width="2" height="14" rx="1"/><rect x="18.5" y="13.5" width="5" height="1.5" rx=".7"/><rect x="24.5" y="13.5" width="5" height="1.5" rx=".7"/></g></svg></div>
+          <h3>No Hawk-Eye budget needed</h3>
+          <p>Runs on the phones players already carry, with an honest confidence score on every verdict.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCREENSHOTS ===== -->
+  <div class="crease-divider" aria-hidden="true"><span></span><svg viewBox="0 0 60 40"><g fill="var(--willow)"><rect x="14" y="8" width="5" height="32" rx="2"/><rect x="27.5" y="8" width="5" height="32" rx="2"/><rect x="41" y="8" width="5" height="32" rx="2"/><rect x="13" y="3" width="16" height="3.5" rx="1.7"/><rect x="31" y="3" width="16" height="3.5" rx="1.7"/></g></svg><span></span></div>
+  <section id="screens" class="section">
+    <div class="container">
+      <h2 class="section-title">See it in action</h2>
+      <p class="section-sub">Real screens from the review app.</p>
+      <div class="showcase">
+        <figure class="shot">
+          <div class="frame"><img src="assets/lbw-3d.jpg" alt="3D LBW projection with a hitting verdict" loading="lazy" /></div>
+          
+          <h3>Get the verdict</h3>
+          <p>"Hitting", 72% confidence. Drag to orbit the delivery in 3D.</p>
+        </figure>
+        <div class="setup">
+          <h3>AI sets up the pitch</h3>
+          <p>AI finds both wickets in each camera's view, so every phone shares one 3D frame. You don't mark anything. Just send the review request.</p>
+          <figure class="angle"><img src="assets/pitch-long-off.jpg" alt="Long off camera with both sets of stumps found by AI" loading="lazy" /><figcaption>Long Off <span>AI found the wickets</span></figcaption></figure>
+          <figure class="angle"><img src="assets/pitch-square-leg.jpg" alt="Square leg camera with the wicket found by AI" loading="lazy" /><figcaption>Square Leg <span>AI found the wickets</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THREE ANGLES ===== -->
+  <section class="angles-wrap">
+    <div class="container">
+      <h2 class="section-title">AI-tracked from every angle.</h2>
+      <p class="section-sub">The same delivery, with the ball path found by AI from each phone.</p>
+      <div class="angles">
+        <figure class="angle"><img src="assets/angle-long-off.jpg" alt="Long off camera with the AI-tracked ball path" loading="lazy" /><figcaption>Long Off <span>AI tracked</span></figcaption></figure>
+        <figure class="angle"><img src="assets/angle-mid-wicket.jpg" alt="Mid wicket camera with the AI-tracked ball path" loading="lazy" /><figcaption>Mid Wicket <span>AI tracked</span></figcaption></figure>
+        <figure class="angle"><img src="assets/angle-square-leg.jpg" alt="Square leg camera with the AI-tracked ball path" loading="lazy" /><figcaption>Square Leg <span>AI tracked</span></figcaption></figure>
+      </div>
+      <div class="verdicts" aria-label="Possible verdicts">
+        <span class="verdict hit">Hitting</span><span class="verdict call">Umpire's call</span><span class="verdict miss">Missing</span><span class="verdict inc">Inconclusive</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DOWNLOAD CTA ===== -->
+  <section id="download" class="cta">
+    <div class="cta-ball" aria-hidden="true"></div>
+    <div class="container cta-inner">
+      <h2>Bring DRS to your league</h2>
+      <p>Download Umpire and try it at your next match.</p>
+      <div class="store-buttons center">
+        <a href="https://testflight.apple.com/join/gychEzMQ" target="_blank" rel="noopener" class="store-btn light" data-app="ios" aria-label="Download Umpire-ios">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Umpire-ios</span>
+          </a>
+          <a href="https://play.google.com/apps/test/com.wizzywave.umpire_camera/8" target="_blank" rel="noopener" class="store-btn light" data-app="android" aria-label="Download Umpire-android">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Umpire-android</span>
+          </a>
+      </div>
+      <p class="contact-line">Questions? Contact us at <a href="mailto:queries@wizzywave.com">queries@wizzywave.com</a></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="copyright-years">2026</span> Umpire</span>
+      <!-- TODO: add a privacy policy link -->
+      <span><a href="#">Privacy</a> · <a href="mailto:queries@wizzywave.com">Contact us: queries@wizzywave.com</a></span>
+    </div>
+  </footer>
+
+  <script>
+    // Copyright starts in 2026; shows "2026–2027" etc. once the year changes.
+    (function () {
+      var start = 2026, now = new Date().getFullYear();
+      if (now > start) document.getElementById("copyright-years").textContent = start + "\u2013" + now;
+    })();
+  </script>
+</body>
+</html>
